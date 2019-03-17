@@ -75,20 +75,6 @@ class WiskyTemplate extends BaseTemplate {
             <!-- navigation menu -->
             <div id="mw-navigation" class="noprint">
                 
-                <!-- two menu tabs: one for edits and one for personal tools -->
-                <div role="navigation" class="mw-portlet" id="p-menutab">
-                    
-                    <!-- tab for edit menu -->
-                    <div id="p-menutab-home">
-                        <img src="<?php echo $this->getSkin()->getSkinStylePath('resources/img/user.png'); ?>">
-                    </div>
-                    
-                    <!-- tab for personal and tools menu -->
-                    <div id="p-menutab-edit">
-                        <img src="<?php echo $this->getSkin()->getSkinStylePath('resources/img/pen.png'); ?>">
-                    </div>
-                </div>
-                
                 <!-- edit menu -->
                 <div
                     role="navigation"

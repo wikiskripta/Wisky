@@ -77,42 +77,6 @@ var Wisky = {
     },
 
     /**
-     * show menu tab home
-     */
-    showMenuHome: function() {
-
-        $("#p-editmenu").hide();
-        $("#p-personal").fadeIn("fast");
-        $("#p-tb").fadeIn("fast");
-        $("#p-navigation").fadeIn("fast");
-        if (mw.config.get("wgUserName") !== null) $("#p-editorial-links").hide();
-        $("#p-coll-print_export").hide();
-        if ($("#p-rel-portals ul li").length > 1) $("#p-rel-portals").fadeIn("fast");
-        if ($("#p-rel-exam ul li").length > 1) $("#p-rel-exam").fadeIn("fast");
-        $("#p-menutab-home").css("background-color", "transparent").removeClass("inactive-menu-tab");
-        $("#p-menutab-edit").css("background-color", "#c8c8c8").addClass("inactive-menu-tab");
-
-    },
-
-    /**
-     * show menu tab edit
-     */
-    showMenuEdit: function() {
-
-        $("#p-editmenu").fadeIn("fast");
-        $("#p-personal").hide();
-        $("#p-tb").hide();
-        $("#p-navigation").hide();
-        if (mw.config.get("wgUserName") !== null) $("#p-editorial-links").fadeIn("fast");
-        $("#p-coll-print_export").fadeIn("fast");
-        if ($("#p-rel-portals ul li").length > 1) $("#p-rel-portals").hide();
-        if ($("#p-rel-exam ul li").length > 1) $("#p-rel-exam").hide();
-        $("#p-menutab-edit").css("background-color", "transparent").removeClass("inactive-menu-tab");
-        $("#p-menutab-home").css("background-color", "#c8c8c8").addClass("inactive-menu-tab");
-
-    },
-
-    /**
      * Visual Editor fix: show the edit bar under the main orange bar
      */
     showVisualBar: function() {
@@ -156,18 +120,6 @@ $(function() {
         $("#pt-login").insertBefore($("#p-personal ul li:first"));
     }
 
-});
-
-/* show edit menu when clicking on its tab */
-
-$("#p-menutab-home").click(function() {
-    Wisky.showMenuHome();
-});
-
-/* show personal and tools menu when clicking on its tab */
-
-$("#p-menutab-edit").click(function() {
-    Wisky.showMenuEdit();
 });
 
 /* fix Visual Editor bar */
