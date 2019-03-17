@@ -148,7 +148,7 @@ textarea {
 }
 
 #mw-navigation .mw-portlet {
-    padding: 0 0.5rem 1rem;
+    padding: 0 1rem 0.5rem;
 }
 
 #mw-navigation .mw-portlet a {
@@ -162,6 +162,7 @@ textarea {
 
 #mw-navigation h3 {
     color: rgb(61, 61, 61);
+    font-size: 0.8rem;
     font-weight: bold;
 }
 
