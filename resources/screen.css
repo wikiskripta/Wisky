@@ -143,11 +143,12 @@ textarea {
 /* navigation menu */
 
 #mw-navigation {
-    margin-top: 2.5rem;
+    margin-top: 2rem;
+    font-size: 0.8rem;
 }
 
 #mw-navigation .mw-portlet {
-    padding: 0 1rem 1rem;
+    padding: 0 0.5rem 1rem;
 }
 
 #mw-navigation .mw-portlet a {
@@ -161,10 +162,7 @@ textarea {
 
 #mw-navigation h3 {
     color: rgb(61, 61, 61);
-    font-size: 0.8rem;
     font-weight: bold;
-    text-transform: uppercase;
-    border-bottom: 1px solid #cccccc;
 }
 
 #mw-navigation #p-personal #pt-login a {
